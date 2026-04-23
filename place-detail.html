@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RateMySpot | Place Detail</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary" href="home.html">RateMySpot</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="home.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="add-place.html">Add Place</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="ranking.html">Ranking</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="profile.html">Profile</a>
+          </li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-outline-primary rounded-3" href="index.html">Log out</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80"
+            alt="Café Aurora"
+            class="img-fluid place-detail-img"
+          >
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+          <div class="d-flex justify-content-between align-items-start mb-3">
+            <div>
+              <h1 class="h2 fw-bold mb-1">Café Aurora</h1>
+              <p class="text-muted mb-0">Café • Downtown</p>
+            </div>
+            <span class="badge text-bg-warning fs-6">4.7 ★</span>
+          </div>
+
+          <p class="mb-3">
+            A cozy coffee shop with a relaxing atmosphere, perfect for studying, chatting with friends, or enjoying a quiet afternoon.
+          </p>
+
+          <p class="mb-2"><strong>Address:</strong> 123 Central Avenue, Downtown</p>
+          <p class="mb-3"><strong>Open hours:</strong> 8:00 AM - 9:00 PM</p>
+
+          <div class="mb-3 d-flex flex-wrap gap-2">
+            <span class="badge text-bg-success">Pet Friendly</span>
+            <span class="badge text-bg-primary">WiFi</span>
+            <span class="badge text-bg-info">Outdoor</span>
+            <span class="badge text-bg-warning">Budget Friendly</span>
+          </div>
+
+          <div class="mt-auto d-grid gap-2">
+            <a href="review.html" class="btn btn-primary rounded-3">Rate this Place</a>
+            <a href="home.html" class="btn btn-outline-secondary rounded-3">Back to Explore</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4 mt-2">
+      <div class="col-lg-6">
+        <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+          <h2 class="h4 fw-bold mb-3">Location</h2>
+
+          <div class="ratio ratio-4x3 rounded-4 overflow-hidden">
+            <iframe
+              src="https://www.google.com/maps?q=Guadalajara&output=embed"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy">
+            </iframe>
+          </div>
+
+          <p class="text-muted mt-3 mb-0">
+            Map preview for the selected place location.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+          <h2 class="h4 fw-bold mb-3">Rating Summary</h2>
+
+          <div class="mb-3">
+            <div class="d-flex justify-content-between">
+              <span>5 stars</span>
+              <span>68%</span>
+            </div>
+            <div class="progress mb-2" style="height: 10px;">
+              <div class="progress-bar" style="width: 68%;"></div>
+            </div>
+
+            <div class="d-flex justify-content-between">
+              <span>4 stars</span>
+              <span>20%</span>
+            </div>
+            <div class="progress mb-2" style="height: 10px;">
+              <div class="progress-bar" style="width: 20%;"></div>
+            </div>
+
+            <div class="d-flex justify-content-between">
+              <span>3 stars</span>
+              <span>8%</span>
+            </div>
+            <div class="progress mb-2" style="height: 10px;">
+              <div class="progress-bar" style="width: 8%;"></div>
+            </div>
+
+            <div class="d-flex justify-content-between">
+              <span>2 stars</span>
+              <span>3%</span>
+            </div>
+            <div class="progress mb-2" style="height: 10px;">
+              <div class="progress-bar" style="width: 3%;"></div>
+            </div>
+
+            <div class="d-flex justify-content-between">
+              <span>1 star</span>
+              <span>1%</span>
+            </div>
+            <div class="progress" style="height: 10px;">
+              <div class="progress-bar" style="width: 1%;"></div>
+            </div>
+          </div>
+
+          <p class="mb-0 text-muted">
+            Based on 124 community reviews.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <section class="mt-4">
+      <div class="card border-0 shadow-sm rounded-4 p-4">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h2 class="h4 fw-bold mb-0">Recent Reviews</h2>
+          <a href="review.html" class="btn btn-sm btn-primary">Write a Review</a>
+        </div>
+
+        <div class="border-bottom pb-3 mb-3">
+          <div class="d-flex justify-content-between align-items-center">
+            <h5 class="mb-1 fw-semibold">Ana M.</h5>
+            <span class="badge text-bg-warning">5 ★</span>
+          </div>
+          <p class="text-muted mb-0">
+            Great atmosphere, delicious coffee, and very comfortable seating. I would definitely come back.
+          </p>
+        </div>
+
+        <div class="border-bottom pb-3 mb-3">
+          <div class="d-flex justify-content-between align-items-center">
+            <h5 class="mb-1 fw-semibold">Luis R.</h5>
+            <span class="badge text-bg-warning">4 ★</span>
+          </div>
+          <p class="text-muted mb-0">
+            Nice place for studying and meeting friends. The coffee was good, but parking was a bit limited.
+          </p>
+        </div>
+
+        <div>
+          <div class="d-flex justify-content-between align-items-center">
+            <h5 class="mb-1 fw-semibold">Sofia T.</h5>
+            <span class="badge text-bg-warning">5 ★</span>
+          </div>
+          <p class="text-muted mb-0">
+            One of my favorite spots in the city. Clean, quiet, and with really friendly staff.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

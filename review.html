@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RateMySpot | Review</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-primary" href="home.html">RateMySpot</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarMain">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item">
+          <a class="nav-link" href="home.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="add-place.html">Add Place</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="ranking.html">Ranking</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="profile.html">Profile</a>
+        </li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-outline-primary rounded-3" href="index.html">Log out</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- CONTENT -->
+<main class="container py-5">
+
+  <div class="row justify-content-center">
+    <div class="col-lg-7">
+
+      <div class="card border-0 shadow-sm rounded-4 p-4">
+
+        <!-- TITLE -->
+        <h2 class="fw-bold mb-2">Rate this Place</h2>
+        <p class="text-muted mb-4">
+          Café Aurora
+        </p>
+
+        <form onsubmit="submitReview(event)">
+
+          <!-- STARS -->
+          <div class="mb-4 text-center">
+            <label class="form-label fw-semibold d-block mb-2">Your Rating</label>
+
+            <div id="stars" class="fs-1">
+              <span onclick="setRating(1)">☆</span>
+              <span onclick="setRating(2)">☆</span>
+              <span onclick="setRating(3)">☆</span>
+              <span onclick="setRating(4)">☆</span>
+              <span onclick="setRating(5)">☆</span>
+            </div>
+
+            <p id="ratingText" class="mt-2 text-muted">Select a rating</p>
+          </div>
+
+          <!-- COMMENT -->
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Your Review</label>
+            <textarea class="form-control" rows="4" placeholder="Write your experience..."></textarea>
+          </div>
+
+          <!-- EXTRA OPTIONS -->
+          <div class="mb-3">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="recommend">
+              <label class="form-check-label">Would you recommend this place?</label>
+            </div>
+
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="return">
+              <label class="form-check-label">Would you come back?</label>
+            </div>
+          </div>
+
+          <!-- BUTTONS -->
+          <div class="d-flex justify-content-between mt-4">
+            <a href="place-detail.html" class="btn btn-outline-secondary">Cancel</a>
+            <button type="submit" class="btn btn-success">Submit Review</button>
+          </div>
+
+        </form>
+
+      </div>
+
+    </div>
+  </div>
+
+</main>
+
+<!-- JS -->
+<script>
+  let rating = 0;
+
+  function setRating(value) {
+    rating = value;
+
+    const stars = document.querySelectorAll("#stars span");
+    stars.forEach((star, index) => {
+      star.textContent = index < value ? "★" : "☆";
+    });
+
+    document.getElementById("ratingText").textContent = value + " out of 5 stars";
+  }
+
+  function submitReview(e) {
+    e.preventDefault();
+
+    if (rating === 0) {
+      alert("Please select a rating");
+      return;
+    }
+
+    alert("Review submitted! (+5 points)");
+
+    window.location.href = "profile.html";
+  }
+</script>
+
+<!-- Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
